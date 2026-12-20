@@ -1,0 +1,51 @@
+customer_id,customer_name,segment,region,city,order_count,total_units,total_spent,total_profit_generated
+1879,Arjun Agarwal,Corporate,West,Ahmedabad,23,61,534962.65,118402.65
+1404,Vivaan Verma,Corporate,South,Bengaluru,28,91,503456.05,115946.05
+2141,Sai Sharma,Consumer,North,Jaipur,28,88,492917.05,112177.05
+1820,Swati Bose,Consumer,West,Mumbai,26,79,474814.4,116474.4
+1758,Deepak Sharma,Small Business,North,Jaipur,20,56,421451.5,80081.5
+2087,Suresh Verma,Consumer,East,Patna,19,54,416084.6,92704.6
+1543,Sai Bansal,Consumer,West,Mumbai,21,68,409571.0,98451.0
+1310,Rajesh Tiwari,Consumer,North,Delhi,18,70,407568.75,97048.75
+2128,Riya Sharma,Small Business,North,Delhi,17,53,403390.4,89490.4
+1658,Ritika Deshmukh,Corporate,South,Hyderabad,25,59,385669.55,87559.55
+1539,Bhavna Bhattacharya,Small Business,West,Nagpur,18,61,380483.8,77563.8
+1125,Aditya Agarwal,Small Business,West,Mumbai,9,24,378822.1,67952.1
+1467,Rohan Mishra,Corporate,South,Coimbatore,15,44,376468.15,82018.15
+1890,Ananya Menon,Consumer,South,Bengaluru,16,52,360885.6,82655.6
+1010,Divya Joshi,Consumer,West,Ahmedabad,19,69,359527.65,79137.65
+2110,Neha Pandey,Consumer,West,Ahmedabad,19,57,358316.95,83156.95
+1684,Bhavna Singh,Corporate,South,Coimbatore,16,45,356762.95,74922.95
+2064,Aarav Deshmukh,Corporate,East,Patna,17,65,356355.0,98415.0
+1120,Shruti Iyer,Small Business,West,Pune,14,41,355291.1,84121.1
+2100,Vivaan Nair,Consumer,West,Mumbai,12,42,354725.7,65275.7
+1913,Meera Das,Small Business,South,Chennai,15,50,352557.45,86137.45
+1545,Shruti Iyer,Corporate,West,Pune,11,41,350886.45,79036.45
+1302,Kavya Joshi,Small Business,West,Mumbai,13,52,350641.4,72661.4
+1694,Pallavi Deshmukh,Consumer,South,Hyderabad,14,34,350513.35,62333.35
+1281,Swati Nair,Consumer,North,Delhi,13,51,336641.05,91161.05
+1293,Pallavi Bhattacharya,Consumer,North,Jaipur,17,47,330184.95,77054.95
+1053,Vivaan Mehta,Consumer,North,Gurugram,15,41,327172.05,69642.05
+1968,Riya Patel,Consumer,East,Ranchi,14,33,323124.05,67744.05
+2027,Riya Saxena,Corporate,East,Kolkata,16,47,321346.2,74586.2
+1078,Sai Kapoor,Corporate,North,Jaipur,17,58,317926.6,66876.6
+1365,Varun Gupta,Corporate,South,Coimbatore,9,25,317427.15,51877.15
+1938,Rohan Verma,Consumer,West,Ahmedabad,11,43,317304.2,74114.2
+1088,Nisha Joshi,Consumer,North,Gurugram,15,42,313907.4,62797.4
+1988,Neha Iyer,Consumer,West,Mumbai,11,37,310934.75,69934.75
+1017,Meera Kulkarni,Consumer,East,Kolkata,7,28,309543.3,70123.3
+1669,Manish Bhat,Corporate,South,Bengaluru,22,73,307071.5,85111.5
+1896,Ananya Pandey,Small Business,North,Jaipur,15,48,304389.8,75709.8
+1926,Swati Choudhary,Corporate,West,Ahmedabad,9,33,302799.05,65999.05
+1552,Aarav Menon,Consumer,West,Ahmedabad,9,28,301883.45,50683.45
+1941,Diya Goyal,Small Business,South,Chennai,6,19,301726.95,54766.95
+1672,Pooja Singh,Consumer,North,Delhi,10,22,299069.5,50939.5
+1052,Sneha Kapoor,Small Business,West,Nagpur,14,47,298710.8,70360.8
+1350,Rajesh Mehta,Consumer,South,Hyderabad,13,22,298289.1,38659.1
+1811,Vikram Malhotra,Small Business,West,Nagpur,16,57,298050.75,74250.75
+1932,Rajesh Patel,Consumer,West,Ahmedabad,11,36,297105.65,63605.65
+1279,Divya Kapoor,Consumer,North,Delhi,7,29,296953.1,47223.1
+1030,Tanvi Gupta,Small Business,South,Chennai,13,38,295868.8,64008.8
+2036,Ritika Saxena,Consumer,East,Patna,12,44,292628.35,67408.35
+1254,Vihaan Agarwal,Consumer,West,Pune,13,48,291804.45,65054.45
+1519,Vivaan Bhattacharya,Small Business,East,Ranchi,13,36,290666.6,59546.6

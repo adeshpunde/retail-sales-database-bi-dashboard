@@ -1,0 +1,9 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Excel temporary lock files
+~$*.xlsx
+
+# Power BI temp files
+*.pbix.tmp

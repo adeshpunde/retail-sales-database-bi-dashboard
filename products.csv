@@ -1,0 +1,61 @@
+product_id,category,sub_category,product_name,unit_price,unit_cost
+2001,Electronics,Smartphones,Nova X12 5G Smartphone,28999,23200
+2002,Electronics,Smartphones,Apex Pro Max 256GB,42999,34800
+2003,Electronics,Smartphones,LiteWave 5G Phone,16499,13000
+2004,Electronics,Laptops,ZenBook 14 Ultrabook,64999,53500
+2005,Electronics,Laptops,WorkMate 15 Business Laptop,48999,40200
+2006,Electronics,Audio,SoundPulse ANC Headphones,6499,4400
+2007,Electronics,Audio,BassDrop True Wireless Earbuds,2499,1550
+2008,Electronics,Audio,StudioBar Bluetooth Speaker,4999,3300
+2009,Electronics,Wearables,FitTrack Pro Smartwatch,7999,5400
+2010,Electronics,Wearables,ActiveBand Health Tracker,2999,1900
+2011,Electronics,Accessories,FastCharge 65W GaN Adapter,1899,1100
+2012,Electronics,Accessories,PowerVault 20000mAh Bank,2299,1350
+2013,Home & Kitchen,Appliances,AeroCrisp Digital Air Fryer,6999,4750
+2014,Home & Kitchen,Appliances,BrewMaster Espresso Maker,11499,8100
+2015,Home & Kitchen,Appliances,PowerBlend Mixer Grinder,4299,2900
+2016,Home & Kitchen,Cookware,TriPly Stainless Kadai Set,3499,2150
+2017,Home & Kitchen,Cookware,NonStick Granite Cookware 5pc,4599,2950
+2018,Home & Kitchen,Cookware,Cast Iron Dutch Oven 4L,3899,2500
+2019,Home & Kitchen,Decor,Nordic Ceramic Table Lamp,2699,1600
+2020,Home & Kitchen,Decor,Minimalist Wall Mirror Set,3299,2000
+2021,Home & Kitchen,Storage,Airtight Kitchen Container Set,1499,880
+2022,Home & Kitchen,Storage,Modular Pantry Rack 4-Tier,2199,1350
+2023,Apparel,Men's Wear,Classic Cotton Oxford Shirt,1899,1050
+2024,Apparel,Men's Wear,Slim Fit Stretch Chinos,2299,1280
+2025,Apparel,Men's Wear,Merino Blend Crewneck Sweater,3199,1850
+2026,Apparel,Women's Wear,Linen Tailored Blazer,4499,2550
+2027,Apparel,Women's Wear,Pleated Midi Wrap Dress,2799,1520
+2028,Apparel,Women's Wear,Cotton Kurti & Palazzo Set,2199,1180
+2029,Apparel,Footwear,AeroStride Running Shoes,4299,2500
+2030,Apparel,Footwear,Urban Leather Loafers,3799,2200
+2031,Apparel,Activewear,DryFit Training Tracksuit,2899,1650
+2032,Apparel,Activewear,FlexCore Yoga Leggings,1599,880
+2033,Furniture,Seating,ErgoPro Mesh Office Chair,12999,9200
+2034,Furniture,Seating,Executive High-Back Chair,17499,12600
+2035,Furniture,Seating,Velvet Accent Lounge Chair,14999,10800
+2036,Furniture,Tables,Solid Wood Study Desk 120cm,11999,8600
+2037,Furniture,Tables,Height-Adjustable Standing Desk,22999,16900
+2038,Furniture,Tables,Minimalist Coffee Table,7499,5300
+2039,Furniture,Storage,5-Shelf Oak Bookshelf,8999,6400
+2040,Furniture,Storage,Compact 3-Drawer Pedestal,5499,3900
+2041,Furniture,Living Room,3-Seater Fabric Sofa,31999,24200
+2042,Furniture,Living Room,TV Media Console Unit,13499,9800
+2043,Beauty & Personal Care,Skincare,Vitamin C Glow Serum 30ml,1199,580
+2044,Beauty & Personal Care,Skincare,HydraBarrier Gel Moisturizer,999,490
+2045,Beauty & Personal Care,Skincare,SPF 50 Matte Sunscreen 50g,699,340
+2046,Beauty & Personal Care,Haircare,Argan Repair Shampoo & Mask,1399,690
+2047,Beauty & Personal Care,Haircare,Ionic Ceramic Hair Dryer,2899,1750
+2048,Beauty & Personal Care,Fragrances,Cedar & Amber Eau de Parfum,3499,1700
+2049,Beauty & Personal Care,Fragrances,Citrus Mist Everyday Cologne,1899,920
+2050,Beauty & Personal Care,Grooming,Precision Beard Trimmer Kit,2199,1280
+2051,Beauty & Personal Care,Grooming,Sonic Electric Toothbrush,2599,1520
+2052,Office Supplies,Stationery,Executive Hardcover Notebook Pack,649,340
+2053,Office Supplies,Stationery,Gel Pen Box (24 Count),499,260
+2054,Office Supplies,Stationery,A4 Copier Paper Ream (5 Pack),1499,980
+2055,Office Supplies,Organizers,Mesh Desk Organizer Tray,899,490
+2056,Office Supplies,Organizers,Aluminum Laptop Riser Stand,1799,1020
+2057,Office Supplies,Organizers,Monitor Arm Single Clamp,3299,2050
+2058,Office Supplies,Printing,InkTank Wireless Color Printer,13999,10600
+2059,Office Supplies,Printing,Black Laser Toner Cartridge,2499,1580
+2060,Office Supplies,Accessories,Wireless Keyboard & Mouse Combo,2199,1320

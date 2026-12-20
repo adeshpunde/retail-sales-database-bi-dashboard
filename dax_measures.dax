@@ -1,0 +1,105 @@
+// =============================================================================
+// File: dax_measures.dax
+// Project: Retail Sales Database & BI Dashboard
+// Author: Adesh Punde
+// Best Practices Applied:
+//   - Explicit measures in a dedicated _Measures table
+//   - Safe zero-division handling via DIVIDE()
+//   - Time intelligence anchored to marked DimDate table
+//   - Single-direction Star Schema filtering (1:*)
+// =============================================================================
+
+// --- 1. CORE KPI MEASURES ---
+
+Total Revenue =
+SUM ( vw_fact_sales[line_revenue] )
+
+Total Cost =
+SUM ( vw_fact_sales[line_cost] )
+
+Total Profit =
+SUM ( vw_fact_sales[line_profit] )
+
+Profit Margin % =
+DIVIDE ( [Total Profit], [Total Revenue], 0 )
+
+Total Orders =
+DISTINCTCOUNT ( vw_fact_sales[order_id] )
+
+Total Units Sold =
+SUM ( vw_fact_sales[quantity] )
+
+Active Customers =
+DISTINCTCOUNT ( vw_fact_sales[customer_id] )
+
+Average Order Value (AOV) =
+DIVIDE ( [Total Revenue], [Total Orders], 0 )
+
+Avg Delivery Days =
+AVERAGE ( vw_fact_sales[delivery_days] )
+
+
+// --- 2. CUSTOMER RETENTION & ORDER COUNT MEASURES ---
+
+Repeat Customers =
+COUNTROWS (
+    FILTER (
+        VALUES ( customers[customer_id] ),
+        CALCULATE ( [Total Orders] ) >= 2
+    )
+)
+
+Repeat Customer Rate % =
+DIVIDE ( [Repeat Customers], [Active Customers], 0 )
+
+Avg Orders per Customer =
+DIVIDE ( [Total Orders], [Active Customers], 0 )
+
+
+// --- 3. TIME INTELLIGENCE MEASURES (Requires DimDate marked as Date Table) ---
+
+Revenue YTD =
+TOTALYTD ( [Total Revenue], dim_date[date_key] )
+
+Revenue Previous Year =
+CALCULATE (
+    [Total Revenue],
+    SAMEPERIODLASTYEAR ( dim_date[date_key] )
+)
+
+Revenue YoY Growth % =
+DIVIDE (
+    [Total Revenue] - [Revenue Previous Year],
+    [Revenue Previous Year],
+    0
+)
+
+Profit Previous Year =
+CALCULATE (
+    [Total Profit],
+    SAMEPERIODLASTYEAR ( dim_date[date_key] )
+)
+
+Profit YoY Growth % =
+DIVIDE (
+    [Total Profit] - [Profit Previous Year],
+    [Profit Previous Year],
+    0
+)
+
+
+// --- 4. CATEGORY & REGIONAL CONTRIBUTION MEASURES ---
+
+Revenue Share % =
+DIVIDE (
+    [Total Revenue],
+    CALCULATE ( [Total Revenue], ALLSELECTED ( products[category] ) ),
+    0
+)
+
+Regional Revenue Share % =
+DIVIDE (
+    [Total Revenue],
+    CALCULATE ( [Total Revenue], ALLSELECTED ( customers[region] ) ),
+    0
+)
